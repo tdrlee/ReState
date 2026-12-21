@@ -9,7 +9,6 @@
   <a href="https://arxiv.org/pdf/2610.21287"><img src="assets/links/paper.svg" alt="Read the paper (PDF)"></a>
   <a href="https://arxiv.org/abs/2610.21287"><img src="assets/links/arxiv.svg" alt="Abstract on arXiv, 2610.21287"></a>
   <a href="https://openreview.net/forum?id=BDTpce4JCC"><img src="assets/links/openreview.svg" alt="OpenReview forum"></a>
-  <a href="#release-plan"><img src="assets/links/code.svg" alt="Read the code release plan"></a>
 </p>
 
 <p><a href="https://tdrlee.github.io/">Donghwan Lee</a><sup>*</sup>, <a href="https://shjo-april.github.io/">Sanghyun Jo</a><sup>*</sup>, Sihyun Kim, <a href="https://ziseoklee.github.io/">Ziseok Lee</a>, <a href="https://aibl.snu.ac.kr/pi-information">Kyungsu Kim</a><sup>†</sup><br>
